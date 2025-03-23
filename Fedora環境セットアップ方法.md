@@ -21,3 +21,8 @@
 # NerdFontのインストール
 * `https://www.nerdfonts.com/font-downloads`にアクセスし、`JetBraionsMono Nerd Font`をダウンロード
 * `unzip`コマンドで解凍後、`mkdir ~/.local/share/fonts && mv * ~/.local/share/fonts`
+
+# バッテリ設定
+## tlp
+* `sudo dnf install tlp tlp-rdw`
+* `sudo systemctl enable --now tlp`
