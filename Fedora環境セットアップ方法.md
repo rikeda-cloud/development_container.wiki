@@ -26,3 +26,8 @@
 ## tlp
 * `sudo dnf install tlp tlp-rdw`
 * `sudo systemctl enable --now tlp`
+* `sudo vi /etc/tlp.conf`で下記の内容を記述
+```
+RUNTIME_PM_ON_BAT=auto
+RUNTIME_PM_ON_AC=auto
+```
