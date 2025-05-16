@@ -9,8 +9,8 @@
 # surface-linuxのインストール
 * `sudo dnf config-manager addrepo --from-repofile=https://pkg.surfacelinux.com/fedora/linux-surface.repo`
 * `sudo dnf install --allowerasing kernel-surface iptsd libwacom-surace`
-* `sudo dnf install kernel-surface-devel`
 * `sudo dnf install surface-secureboot`
+* `sudo dnf install kernel-surface-devel`
 * `sudo systemctl enable --now linux-surface-default-watchdog.path`
 * `sudo linux-surface-default-watchdog.py`
 
