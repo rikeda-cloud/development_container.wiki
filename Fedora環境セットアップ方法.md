@@ -19,7 +19,7 @@
 * `ibus-daemon -drx`
 
 # NerdFontのインストール
-* `https://www.nerdfonts.com/font-downloads`にアクセスし、`JetBraionsMono Nerd Font`をダウンロード
+* `https://www.nerdfonts.com/font-downloads`にアクセスし、`JetBrainsMono Nerd Font`をダウンロード
 * `unzip`コマンドで解凍後、`mkdir ~/.local/share/fonts && mv * ~/.local/share/fonts`
 
 # バッテリ設定
